@@ -3,6 +3,44 @@ Este documento de análise de requisitos foi elaborado para os stakeholders envo
 
 ## **Histórico de Versões:**
 - **Versão 1.0 (Data):** Primeira versão do documento, descrevendo requisitos funcionais e não funcionais.
+    ### **Requisitos Funcionais:**
+1. **Cadastro de Usuários:**
+   - O sistema deve permitir que cidadãos, catadores e empresas de reciclagem se cadastrem no aplicativo, fornecendo informações básicas e detalhes de contato.
+
+2. **Localização de EcoPoints:**
+   - Os cidadãos devem poder visualizar os EcoPoints próximos em um mapa, indicando os pontos de coleta de reciclagem sólida na cidade.
+
+3. **Agendamento de Coletas:**
+   - Cidadãos devem poder agendar coletas de resíduos sólidos através do aplicativo, especificando o tipo e quantidade de resíduos a serem coletados.
+
+4. **Registro de Transações:**
+   - Catadores devem poder registrar as transações, indicando a quantidade e tipos de resíduos coletados e entregues às empresas de reciclagem.
+
+5. **Cálculo de Recompensas:**
+   - O sistema deve calcular as recompensas em dinheiro (cashback) com base na quantidade de resíduos coletados e reciclados pelos usuários.
+
+6. **Dashboard para a Prefeitura:**
+   - A plataforma deve fornecer um dashboard em tempo real para a prefeitura, exibindo métricas sobre o volume de resíduos sólidos coletados, valor de CO2 reduzido e outras estatísticas relevantes.
+
+### **Requisitos Não Funcionais:**
+1. **Desempenho:**
+   - O sistema deve ser capaz de suportar até 10.000 usuários simultâneos, garantindo resposta rápida e eficiente às solicitações dos usuários.
+  
+2. **Segurança:**
+   - Todas as transações e dados pessoais dos usuários devem ser criptografados para garantir a segurança das informações.
+
+3. **Disponibilidade:**
+   - O sistema deve estar disponível 24/7, com tempo de inatividade planejado limitado para manutenção, não excedendo 2 horas por mês.
+
+4. **Usabilidade:**
+   - A interface do usuário deve ser intuitiva e fácil de usar, garantindo uma experiência amigável para usuários de todas as idades e níveis de habilidade tecnológica.
+
+5. **Compatibilidade:**
+   - O aplicativo deve ser compatível com dispositivos Android (versão 6.0 e superior) e iOS (versão 12 e superior), bem como navegadores web modernos, como Chrome, Firefox e Safari.
+
+6. **Localização:**
+   - A funcionalidade de geolocalização deve ser precisa, garantindo que os usuários possam encontrar EcoPoints próximos com precisão de até 10 metros.
+
 - **Versão 1.1 (Data):** Inclusão de requisitos adicionais com base no feedback dos stakeholders.
 
 ## **Introdução:**
@@ -55,6 +93,3 @@ O sistema foi projetado com flexibilidade para acomodar mudanças futuras nas ne
 
 Este documento serve como referência fundamental para o desenvolvimento do aplicativo TechRenova, assegurando que todos os requisitos sejam compreendidos e implementados de maneira profissional e eficiente.
 
----
-
-Por favor, substitua "[Inserir Número da Versão]" e "[Inserir Data]" pelos números de versão e datas apropriados antes de inserir este conteúdo no wiki do GitHub.
