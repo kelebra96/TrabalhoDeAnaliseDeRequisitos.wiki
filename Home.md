@@ -81,12 +81,12 @@ O sistema TechRenova utiliza modelos de objetos para representar usuários, tran
 ## **Evolução do Sistema:**
 O sistema foi projetado com flexibilidade para acomodar mudanças futuras nas necessidades dos usuários e avanços tecnológicos. Ele pode ser facilmente atualizado para incluir novos recursos, como métodos de pagamento adicionais e funcionalidades de gamificação para incentivar a reciclagem.
 
-## **Apêndices:**
+## **Apêndices: (Em construção)**
 - Descrição detalhada dos endpoints da API utilizada pelo aplicativo.
 - Especificações técnicas do hardware recomendado para o servidor de aplicativos.
 - Estrutura do banco de dados, incluindo tabelas, relacionamentos e tipos de dados utilizados.
 
-## **Índice:**
+## **Índice: (Em construção)**
 - Índice Alfabético
 - Índice de Diagramas
 - Índice de Funções
